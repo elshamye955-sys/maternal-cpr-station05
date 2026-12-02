@@ -1,0 +1,1 @@
+Station 05 FINAL — upload all files in 01_WebAR to GitHub Pages root. Open skill05.html over HTTPS. Existing target retained; verify printed marker match. Training schematic only; clinical faculty review required. No patient data. Camera/device testing pending.
